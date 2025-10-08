@@ -4,7 +4,7 @@ import { ChatContext } from '../../context/ChatContext';
 
 
 export const InputBox = () => {
-  const {sendMessage} = useContext(ChatContext);
+  const {sendMessage, loading} = useContext(ChatContext);
   
   const [input, setInput] = useState('');
 
@@ -25,9 +25,9 @@ export const InputBox = () => {
                 rows={1}
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Pregunta a CineAI..."
-                className=" text-gray-300 w-full min-h-[50px] max-h-48 px-4 py-3 rounded-lg resize-none focus:outline-none focus:ring-2 focus:ring-gray-700 transition-all leading-relaxed"
-                
+                className=" text-gray-300 disabled:bg-[#080808] w-full min-h-[50px] max-h-48 px-4 py-3 rounded-lg resize-none focus:outline-none focus:ring-2 focus:ring-gray-700 transition-all leading-relaxed"
+                disabled={loading}
+                placeholder={loading ? "CineAsereBot está pensando…" : "Escribe tu pregunta, asere..."}
             />
             <button className='p-2 cursor-pointer rounded-lg h-fit flex items-center bg-[#4f46e5] hover:bg-[#827ce6] transition' onClick={handleClick}><SendHorizontal color="white" /></button>
 

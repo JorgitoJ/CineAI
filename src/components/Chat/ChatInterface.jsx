@@ -7,7 +7,7 @@ import { ChatContext } from "../../context/ChatContext";
 export const ChatInterface = () => {
     const {messages} = useContext(ChatContext);
   return (
-    <div className="text-white">
+    <div className="text-white ">
         <div className="pt-20">
             <div className="flex flex-col justify-center items-center p-4">
                 <div className="pb-4">
