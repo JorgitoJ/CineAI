@@ -16,7 +16,7 @@ export const InputBox = () => {
     
 
   return (
-    <div className='pt-20 pb-4'>
+    <div className='pt-10 pb-4 sticky bottom-0'>
         <div className=' flex justify-center bg-[#111011] lg:mx-20 xl:mx-80 rounded-xl'>
             <div className='w-full flex p-2 gap-2 items-center'>
             <textarea
