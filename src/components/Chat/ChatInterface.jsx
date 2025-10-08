@@ -1,6 +1,11 @@
+import { useContext } from "react"
+import { InputBox } from "./InputBox"
+import { MessageBubble } from "./MessageBubble"
+import { ChatContext } from "../../context/ChatContext";
 
-
+  
 export const ChatInterface = () => {
+    const {messages} = useContext(ChatContext);
   return (
     <div className="text-white">
         <div className="pt-20">
@@ -16,6 +21,14 @@ export const ChatInterface = () => {
             <div>
 
             </div>
+            {messages.map((messages, index) => (
+                <MessageBubble
+                    key={index}
+                    message={messages}
+                    isSentByCurrentUser={messages.isSentByCurrentUser}
+          />
+        ))}
+            <InputBox/>
         </div>
     </div>
   )

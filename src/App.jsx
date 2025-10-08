@@ -10,7 +10,6 @@ function App() {
     <div className="min-h-screen bg-neutral-950">
       <Header/>
       <ChatInterface/>
-      <InputBox/> 
     </div>
   )
 }
